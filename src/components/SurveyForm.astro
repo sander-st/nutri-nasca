@@ -1,0 +1,267 @@
+---
+// Componente de Encuesta y Formulario de Captación de Leads (Tailwind CSS v4)
+---
+
+<section id="survey" class="py-24 bg-primary-dark relative overflow-hidden">
+  <!-- Capa de decoraciones de fondo con gradientes radiales -->
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_10%_20%,rgba(217,119,6,0.05)_0%,transparent_50%),radial-gradient(circle_at_90%_80%,rgba(20,128,82,0.15)_0%,transparent_60%)] pointer-events-none"></div>
+
+  <div class="container fade-in-up delay-300">
+    <div class="bg-surface-custom text-text-main rounded-[32px] p-6 md:p-16 max-w-[760px] mx-auto shadow-[0_40px_80px_-20px_rgba(0,0,0,0.4)] relative z-10 border border-white/8">
+      
+      <div class="text-center mb-14">
+        <span class="inline-block bg-[rgba(217,119,6,0.1)] text-secondary font-extrabold px-4 py-1.5 rounded-full text-xs uppercase tracking-wider mb-4">
+          Paso Final 📋
+        </span>
+        <h2 class="text-3xl font-extrabold mb-3 text-text-main tracking-tight">Queremos escucharte</h2>
+        <p class="text-lg max-w-[500px] mx-auto text-text-muted leading-normal">
+          Ayúdanos a definir el menú y asegura tu <strong class="text-primary font-bold">30% de descuento</strong> en tu prueba de 3 días.
+        </p>
+      </div>
+      
+      <form class="space-y-8" id="leadForm">
+        <!-- Pregunta 1 -->
+        <div class="mb-10">
+          <label class="block font-bold text-[1.15rem] mb-5 text-text-main leading-snug">
+            1. ¿Qué servicio te gustaría recibir principalmente?
+          </label>
+          <div class="flex flex-col gap-3.5">
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q1" value="Solo Desayuno Saludable" required class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Solo Desayuno saludable
+              </span>
+            </label>
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q1" value="Solo Almuerzo Balanceado" class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Solo Almuerzo balanceado
+              </span>
+            </label>
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q1" value="Desayuno y Almuerzo" class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Ambos (Desayuno y Almuerzo)
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pregunta 2 -->
+        <div class="mb-10">
+          <label class="block font-bold text-[1.15rem] mb-5 text-text-main leading-snug">
+            2. ¿Cuál es tu mayor problema actual con las comidas en Nasca?
+          </label>
+          <div class="flex flex-col gap-3.5">
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q2" value="Comida con demasiada grasa o condimento" required class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Todo tiene demasiada grasa o condimento.
+              </span>
+            </label>
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q2" value="No hay opciones sanas cerca" class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                No hay opciones sanas cerca de mi oficina.
+              </span>
+            </label>
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q2" value="No tengo tiempo de cocinar" class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                No tengo tiempo de cocinar temprano.
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pregunta 3 -->
+        <div class="mb-10">
+          <label class="block font-bold text-[1.15rem] mb-5 text-text-main leading-snug">
+            3. ¿Qué aspecto de tu salud te preocupa más cuidar o prevenir?
+          </label>
+          <div class="flex flex-col gap-3.5">
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q3" value="Controlar peso y tener más energía" required class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Controlar/bajar de peso y tener más energía.
+              </span>
+            </label>
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q3" value="Evitar enfermedades (diabetes, gastritis)" class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Evitar enfermedades futuras (diabetes, gastritis).
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pregunta 4 -->
+        <div class="mb-10">
+          <label class="block font-bold text-[1.15rem] mb-5 text-text-main leading-snug">
+            4. ¿Dónde te gustaría recibir el servicio?
+          </label>
+          <div class="flex flex-col gap-3.5">
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q4" value="Oficina (Zona Centro / Comercial)" required class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                En mi Oficina (Zona Centro / Comercial)
+              </span>
+            </label>
+            <label class="flex items-center p-4 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q4" value="Domicilio" class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[22px] h-[22px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2.5 h-2.5 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                En mi Domicilio
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pregunta 5 (Grupo Destacado) -->
+        <div class="bg-gradient-to-br from-secondary/5 to-secondary/2 p-6 md:p-8 rounded-[24px] border-[1.5px] border-dashed border-secondary/35 shadow-[inset_0_2px_4px_rgba(217,119,6,0.01)]">
+          <label class="block font-bold text-[1.15rem] mb-3 text-text-main leading-snug">
+            5. ¡Reserva tu 30% de Descuento!
+          </label>
+          <p class="text-sm -mt-1 mb-6 text-text-muted">
+            Registra tus datos de contacto para asociar el cupón de descuento a tu número.
+          </p>
+          <div class="flex flex-col md:flex-row gap-5">
+            <div class="flex-1 relative">
+              <span class="absolute left-5 top-1/2 -translate-y-1/2 text-lg pointer-events-none opacity-80">👤</span>
+              <input type="text" id="name" placeholder="Tu Nombre completo" required class="w-full pl-14 pr-5 py-4 border-2 border-primary/8 rounded-[16px] text-base transition-all duration-400 bg-white text-text-main placeholder-[#8CA09A] focus:outline-none focus:border-primary focus:shadow-[0_0_0_4px_rgba(13,92,58,0.1)]">
+            </div>
+            <div class="flex-1 relative">
+              <span class="absolute left-5 top-1/2 -translate-y-1/2 text-lg pointer-events-none opacity-80">📱</span>
+              <input type="tel" id="whatsapp" placeholder="Tu WhatsApp (ej: 987654321)" required class="w-full pl-14 pr-5 py-4 border-2 border-primary/8 rounded-[16px] text-base transition-all duration-400 bg-white text-text-main placeholder-[#8CA09A] focus:outline-none focus:border-primary focus:shadow-[0_0_0_4px_rgba(13,92,58,0.1)]">
+            </div>
+          </div>
+        </div>
+
+        <!-- Botón de Envío -->
+        <button type="submit" class="w-full bg-primary text-white py-5 rounded-[16px] text-[1.15rem] font-extrabold flex items-center justify-center gap-3.5 mt-10 transition-all duration-400 ease-out shadow-[0_15px_30px_-5px_rgba(13,92,58,0.25)] hover:bg-primary-light hover:-translate-y-1 hover:shadow-[0_20px_35px_-5px_rgba(13,92,58,0.35)] disabled:bg-[#8CA09A] disabled:shadow-none disabled:cursor-not-allowed group">
+          <span>Enviar respuestas y Reservar Descuento</span>
+          <svg class="transition-transform duration-400 group-hover:translate-x-1.5" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+        <p class="text-center text-xs text-text-muted mt-5">
+          🔒 Tus datos están protegidos. El envío abrirá WhatsApp para validar tu identidad.
+        </p>
+      </form>
+      
+      <!-- Estado de Éxito -->
+      <div id="successMessage" class="text-center py-10 px-4 hidden">
+        <div class="w-[90px] h-[90px] bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-8 shadow-[0_10px_20px_rgba(13,92,58,0.05)]">
+          <span class="text-[3.5rem] leading-none">🎉</span>
+        </div>
+        <h3 class="text-3xl font-extrabold mb-4 text-primary tracking-tight">¡Cupón Reservado Exitosamente!</h3>
+        <p class="text-lg text-text-muted mb-10 leading-relaxed max-w-[550px] mx-auto">
+          Hemos registrado tus respuestas para armar los mejores menús saludables en Nasca.
+        </p>
+        
+        <!-- Caja del Cupón -->
+        <div class="bg-gradient-to-br from-secondary/5 to-secondary/2 border-2 border-dashed border-secondary p-8 rounded-[24px] max-w-[420px] mx-auto mb-12 shadow-[0_10px_25px_-5px_rgba(217,119,6,0.05)]">
+          <span class="block text-xs font-extrabold tracking-[0.15em] text-secondary mb-3">CUPÓN EXCLUSIVO</span>
+          <span class="block text-3xl md:text-4xl font-black tracking-wider text-text-main mb-2">NUTRI30-NASCA</span>
+          <span class="block text-base text-text-muted font-bold">30% de Descuento (Prueba 3 Días)</span>
+        </div>
+        
+        <p class="text-base text-text-muted mb-6 max-w-[480px] mx-auto">
+          Se ha abierto una conversación en WhatsApp para confirmar tu cupón. Si no abrió automáticamente, haz clic en el siguiente enlace:
+        </p>
+        <a id="whatsappFallbackBtn" href="#" target="_blank" class="inline-flex items-center justify-center bg-[#25D366] text-white px-9 py-4 rounded-[16px] font-extrabold transition-all duration-400 ease-out shadow-[0_12px_24px_-5px_rgba(37,211,102,0.35)] text-[1.05rem] hover:bg-[#128C7E] hover:-translate-y-1 hover:shadow-[0_18px_30px_-5px_rgba(37,211,102,0.45)]">
+          <span>Reabrir WhatsApp 📱</span>
+        </a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<script>
+  // Número de WhatsApp del negocio al que llegarán los datos
+  const WHATSAPP_PHONE = '51999999999';
+
+  const form = document.getElementById('leadForm') as HTMLFormElement | null;
+  const successMsg = document.getElementById('successMessage');
+  const fallbackBtn = document.getElementById('whatsappFallbackBtn') as HTMLAnchorElement | null;
+
+  if (form && successMsg) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      const btn = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+      if (btn) {
+        btn.innerHTML = '<span>Procesando...</span>';
+        btn.disabled = true;
+        
+        // Obtener valores de la encuesta
+        const q1Val = (form.querySelector('input[name="q1"]:checked') as HTMLInputElement)?.value || '';
+        const q2Val = (form.querySelector('input[name="q2"]:checked') as HTMLInputElement)?.value || '';
+        const q3Val = (form.querySelector('input[name="q3"]:checked') as HTMLInputElement)?.value || '';
+        const q4Val = (form.querySelector('input[name="q4"]:checked') as HTMLInputElement)?.value || '';
+        const nameVal = (document.getElementById('name') as HTMLInputElement)?.value || '';
+        const whatsappVal = (document.getElementById('whatsapp') as HTMLInputElement)?.value || '';
+
+        // Formatear el mensaje de WhatsApp
+        const text = 
+          `¡Hola Nutri-Nasca! 🥗\n` +
+          `Vengo de la web y quiero asegurar mi *30% de descuento* en la prueba de 3 días.\n\n` +
+          `📋 *Respuestas de mi encuesta:*\n` +
+          `1. Servicio deseado: *${q1Val}*\n` +
+          `2. Mayor problema actual: *${q2Val}*\n` +
+          `3. Preocupación de salud: *${q3Val}*\n` +
+          `4. Lugar de entrega: *${q4Val}*\n\n` +
+          `👤 *Mis Datos de Registro:*\n` +
+          `- Nombre completo: *${nameVal}*\n` +
+          `- WhatsApp de contacto: *${whatsappVal}*`;
+
+        const whatsappUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(text)}`;
+
+        // Configurar botón fallback en el mensaje de éxito
+        if (fallbackBtn) {
+          fallbackBtn.href = whatsappUrl;
+        }
+
+        setTimeout(() => {
+          form.style.display = 'none';
+          successMsg.classList.remove('hidden');
+          successMsg.classList.add('fade-in-up');
+          
+          // Abrir WhatsApp en pestaña nueva
+          window.open(whatsappUrl, '_blank');
+        }, 1000);
+      }
+    });
+  }
+</script>

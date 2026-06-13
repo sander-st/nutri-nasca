@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0D5C3A; /* Verde Bosque Orgánico */
+  --color-primary-light: #148052;
+  --color-primary-dark: #083D26;
+  --color-secondary: #D97706; /* Oro Cálido */
+  --color-secondary-light: #F59E0B;
+  --color-background-custom: #FAF9F5; /* Crema Cálido */
+  --color-surface-custom: #FFFFFF;
+  --color-text-main: #1A2E26; /* Verde Oscuro */
+  --color-text-muted: #556E64;
+  --color-danger-custom: #DC2626;
+  --color-border-custom: rgba(13, 92, 58, 0.08);
+  --color-shadow-custom: rgba(26, 46, 38, 0.06);
+  
+  --font-family-base: 'Outfit', system-ui, -apple-system, sans-serif;
+}
+
+/* Clases de utilidad específicas */
+@utility container {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+@utility text-danger {
+  color: var(--color-danger-custom);
+  position: relative;
+  display: inline-block;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0.15em;
+    left: 0;
+    width: 100%;
+    height: 0.15em;
+    background-color: rgba(220, 38, 38, 0.15);
+    z-index: -1;
+  }
+}
+
+
+/* Custom Keyframes & Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 20px 25px -5px rgba(13, 92, 58, 0.1), 0 10px 10px -5px rgba(13, 92, 58, 0.04);
+  }
+  50% {
+    transform: scale(1.025);
+    box-shadow: 0 25px 35px -5px rgba(13, 92, 58, 0.18), 0 15px 15px -5px rgba(13, 92, 58, 0.08);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.delay-100 { animation-delay: 150ms; }
+.delay-200 { animation-delay: 300ms; }
+.delay-300 { animation-delay: 450ms; }
+
+.pulse-anim {
+  animation: pulse-soft 4s infinite ease-in-out;
+}
+
+html, body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-background-custom);
+  color: var(--color-text-main);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+}
