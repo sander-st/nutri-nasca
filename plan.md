@@ -73,7 +73,8 @@ Para evitar la fricción, el formulario se incrustará directamente en la secci�
 | **2** | ¿Cuál es tu mayor problema actual con las comidas en Nasca? | Selección Única | - Todo tiene demasiada grasa/condimento.<br>- No hay opciones sanas cerca de mi oficina.<br>- No tengo tiempo de cocinar temprano. | Validar cuál es el dolor más rentable de solucionar. |
 | **3** | ¿Qué aspecto de tu salud te preocupa más cuidar o prevenir? | Selección Única | - Controlar/bajar de peso y tener más energía.<br>- Evitar enfermedades futuras (diabetes, gastritis). | Refinar el marketing de contenido futuro. |
 | **4** | ¿Dónde te gustaría recibir el servicio? | Selección Única | - En mi Oficina (Zona Centro / Comercial)<br>- En mi Domicilio | Mapear la logística de delivery en la ciudad. |
-| **5** | ¡Reserva tu 30% de Descuento! | Campos de Texto | - Nombre completo<br>- Número de WhatsApp | **Captación de Leads (Clientes potenciales listos para el cierre).** |
+| **5** | ¿Cuánto estarías dispuesto a invertir en tu alimentación saludable por día? (Contexto Nasca: Desayuno común S/ 10, Almuerzo S/ 10 a S/ 15) | Selección Única | - S/ 12 por desayuno saludable<br>- S/ 15 por almuerzo balanceado<br>- S/ 25 por el combo completo diario con delivery | Validar la viabilidad de precios y rentabilidad frente al menú tradicional. |
+| **6** | ¡Reserva tu 30% de Descuento! | Campos de Texto | - Nombre completo<br>- Número de WhatsApp | **Captación de Leads (Clientes potenciales listos para el cierre).** |
 
 ---
 
