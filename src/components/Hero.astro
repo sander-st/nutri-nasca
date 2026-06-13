@@ -2,46 +2,74 @@
 // Componente de Cabecera (Hero) - Sección de Atención (Tailwind CSS v4)
 ---
 
-<section class="py-24 text-center bg-[radial-gradient(100%_100%_at_50%_0%,rgba(13,92,58,0.08)_0%,rgba(250,249,245,0)_100%)] relative overflow-hidden">
+<section class="py-14 md:py-24 text-center bg-[radial-gradient(100%_100%_at_50%_0%,rgba(13,92,58,0.08)_0%,rgba(250,249,245,0)_100%)] relative overflow-hidden">
   <!-- Capa de gradiente de fondo alternativa -->
   <div class="absolute -top-[10%] -left-[10%] w-[120%] h-[60%] bg-[radial-gradient(circle,rgba(217,119,6,0.04)_0%,transparent_70%)] -z-10 pointer-events-none"></div>
 
   <div class="container fade-in-up">
-    <div class="mb-8">
+    <div class="mb-6 md:mb-8">
       <span class="bg-primary/5 text-primary px-5 py-2 rounded-full text-xs font-extrabold tracking-wider border border-primary/12 shadow-[0_4px_12px_rgba(13,92,58,0.03)] uppercase">
         Lanzamiento Exclusivo en Nasca 📍
       </span>
     </div>
     
-    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6 max-w-[850px] mx-auto text-text-main tracking-tight">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 md:mb-6 max-w-[850px] mx-auto text-text-main tracking-tight px-2">
       ¿Tu almuerzo diario te está alimentando o te está <span class="text-danger">enfermando</span> lentamente?
     </h1>
     
-    <p class="text-lg md:text-xl text-text-muted max-w-[620px] mx-auto mb-16 font-normal leading-relaxed">
+    <p class="text-base sm:text-lg md:text-xl text-text-muted max-w-[620px] mx-auto mb-10 md:mb-16 font-normal leading-relaxed px-4">
       Una alternativa balanceada, libre de grasas saturadas y diseñada para el ritmo de la oficina en Nasca.
     </p>
     
-    <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 relative max-w-[820px] mx-auto p-4">
-      <!-- Tarjeta: Menú tradicional -->
-      <div class="flex-1 rounded-[24px] overflow-hidden relative shadow-[0_20px_40px_-10px_rgba(26,46,38,0.06),0_1px_3px_rgba(0,0,0,0.02)] aspect-4/3 transition-all duration-500 ease-out border border-text-main/5 hover:-translate-y-2 hover:scale-[1.01] group bad">
-        <img src="/images/greasy_lunch.png" alt="Menú tradicional grasoso" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-106" />
-        <div class="absolute bottom-0 left-0 right-0 p-6 pt-12 bg-gradient-to-t from-text-main/90 via-text-main/40 to-transparent text-white font-bold text-lg text-center tracking-tight">
-          El Menú de Siempre
+    <!-- Contenedor del Control de Comparación Interactivo -->
+    <div class="w-full max-w-[640px] mx-auto px-2 sm:px-4">
+      <div class="relative w-full aspect-[4/3] rounded-[28px] overflow-hidden border-4 border-white shadow-[0_20px_50px_-12px_rgba(13,92,58,0.12)] touch-none select-none cursor-ew-resize group" id="slider-container" style="--percent: 50%;">
+        <!-- Imagen Fondo: El Menú de Siempre -->
+        <img src="/images/greasy_lunch.png" alt="Menú tradicional grasoso" class="absolute inset-0 w-full h-full object-cover pointer-events-none" />
+        <div class="absolute bottom-4 left-4 z-10 bg-[#162820]/85 backdrop-blur-sm text-[#E6EFEA] text-[11px] sm:text-xs font-bold py-1.5 px-3.5 rounded-full border border-white/5 shadow-sm">
+          Menú tradicional 🍟
         </div>
-      </div>
-      
-      <!-- Círculo VS flotante en el centro -->
-      <div class="w-14 h-14 bg-secondary border-4 border-background-custom rounded-full flex items-center justify-center font-black text-lg text-white shadow-[0_10px_25px_-5px_rgba(217,119,6,0.4)] absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 tracking-widest -rotate-12">
-        VS
-      </div>
-      
-      <!-- Tarjeta: Propuesta saludable -->
-      <div class="flex-1 rounded-[24px] overflow-hidden relative shadow-[0_25px_50px_-12px_rgba(13,92,58,0.15)] aspect-4/3 transition-all duration-500 ease-out border-[3.5px] border-primary hover:-translate-y-2 hover:scale-[1.01] group pulse-anim">
-        <img src="/images/healthy_lunch.png" alt="Almuerzo saludable" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-106" />
-        <div class="absolute bottom-0 left-0 right-0 p-6 pt-12 bg-gradient-to-t from-primary/95 via-primary/45 to-transparent text-white font-bold text-lg text-center tracking-tight">
-          Nuestra Propuesta
+
+        <!-- Imagen Frente: Nuestra Propuesta (Clipped con CSS polygon) -->
+        <img src="/images/healthy_lunch.png" alt="Almuerzo saludable y balanceado" class="absolute inset-0 w-full h-full object-cover pointer-events-none" style="clip-path: polygon(0 0, var(--percent) 0, var(--percent) 100%, 0 100%);" />
+        <div class="absolute bottom-4 right-4 z-10 bg-[#0D5C3A]/90 backdrop-blur-sm text-white text-[11px] sm:text-xs font-bold py-1.5 px-3.5 rounded-full border border-white/10 shadow-sm">
+          Menú saludable 🌱
         </div>
+
+        <!-- Indicador de instrucción flotante -->
+        <div class="absolute top-4 left-1/2 -translate-x-1/2 z-10 bg-white/95 border border-primary/10 shadow-sm text-text-main text-[11px] font-bold py-1.5 px-4 rounded-full flex items-center gap-1.5 transition-opacity duration-300 pointer-events-none" id="slider-hint">
+          <span>Desliza para comparar</span>
+          <span class="animate-pulse">↔</span>
+        </div>
+
+        <!-- Línea del divisor táctil -->
+        <div class="absolute top-0 bottom-0 w-[3px] bg-white z-20 pointer-events-none shadow-[0_0_8px_rgba(0,0,0,0.3)]" style="left: var(--percent);">
+          <!-- Grab Handle (Botón VS) -->
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 bg-secondary border-[3.5px] border-white rounded-full flex items-center justify-center font-extrabold text-sm text-white shadow-[0_4px_15px_rgba(217,119,6,0.3)] group-hover:scale-105 transition-transform duration-300">
+            VS
+          </div>
+        </div>
+
+        <!-- Slider de Rango Nativo Invisible para interacción óptima -->
+        <input type="range" min="0" max="100" value="50" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-25 touch-none" id="slider-range" aria-label="Comparar almuerzos" />
       </div>
     </div>
   </div>
 </section>
+
+<script>
+  const container = document.getElementById('slider-container');
+  const range = document.getElementById('slider-range');
+  const hint = document.getElementById('slider-hint');
+
+  if (range && container) {
+    range.addEventListener('input', (e) => {
+      const val = (e.target as HTMLInputElement).value;
+      container.style.setProperty('--percent', `${val}%`);
+      if (hint) {
+        hint.style.opacity = '0';
+      }
+    });
+  }
+</script>
+
