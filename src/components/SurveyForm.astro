@@ -146,10 +146,46 @@
           </div>
         </div>
 
-        <!-- Pregunta 5 (Grupo Destacado) -->
+        <!-- Pregunta 5 -->
+        <div class="mb-8">
+          <label class="block font-bold text-[1.05rem] sm:text-[1.15rem] mb-4 text-text-main leading-snug px-1">
+            5. ¿Cuánto estarías dispuesto a invertir en tu alimentación saludable por día?
+          </label>
+          <div class="flex flex-col gap-3">
+            <label class="flex items-center p-3.5 sm:p-4.5 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q5" value="Menos de S/. 12 (Económico)" required class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[20px] h-[20px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2 h-2 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-sm sm:text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Menos de S/. 12 (Económico)
+              </span>
+            </label>
+            <label class="flex items-center p-3.5 sm:p-4.5 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q5" value="Entre S/. 12 y S/. 18 (Estándar)" class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[20px] h-[20px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2 h-2 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-sm sm:text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Entre S/. 12 y S/. 18 (Estándar/Equilibrado)
+              </span>
+            </label>
+            <label class="flex items-center p-3.5 sm:p-4.5 md:p-5 border-2 border-primary/8 rounded-[16px] cursor-pointer transition-all duration-400 ease-out bg-background-custom relative hover:border-primary-light hover:bg-primary/3 has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:shadow-[0_8px_20px_-5px_rgba(13,92,58,0.08)] group">
+              <input type="radio" name="q5" value="Más de S/. 18 (Premium)" class="peer absolute opacity-0 w-0 h-0">
+              <span class="w-[20px] h-[20px] border-[2.5px] border-primary/20 rounded-full mr-4 inline-block relative flex-shrink-0 transition-all duration-400 bg-white peer-checked:border-primary group-hover:border-primary-light/50">
+                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-0 w-2 h-2 rounded-full bg-primary transition-all duration-400 peer-checked:scale-100"></span>
+              </span>
+              <span class="text-sm sm:text-[1.05rem] font-medium text-text-main transition-all duration-400 peer-checked:text-primary-dark peer-checked:font-bold">
+                Más de S/. 18 (Premium/Personalizado)
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pregunta 6 (Grupo Destacado) -->
         <div class="bg-gradient-to-br from-secondary/5 to-secondary/2 p-5 sm:p-7 md:p-8 rounded-[24px] border-[1.5px] border-dashed border-secondary/35 shadow-[inset_0_2px_4px_rgba(217,119,6,0.01)]">
           <label class="block font-bold text-[1.05rem] sm:text-[1.15rem] mb-2 text-text-main leading-snug">
-            5. ¡Reserva tu 30% de Descuento!
+            6. ¡Reserva tu 30% de Descuento!
           </label>
           <p class="text-xs sm:text-sm -mt-0.5 mb-5 text-text-muted">
             Registra tus datos de contacto para asociar el cupón de descuento a tu número.
@@ -230,6 +266,7 @@
         const q2Val = (form.querySelector('input[name="q2"]:checked') as HTMLInputElement)?.value || '';
         const q3Val = (form.querySelector('input[name="q3"]:checked') as HTMLInputElement)?.value || '';
         const q4Val = (form.querySelector('input[name="q4"]:checked') as HTMLInputElement)?.value || '';
+        const q5Val = (form.querySelector('input[name="q5"]:checked') as HTMLInputElement)?.value || '';
         const nameVal = (document.getElementById('name') as HTMLInputElement)?.value || '';
         const whatsappVal = (document.getElementById('whatsapp') as HTMLInputElement)?.value || '';
 
@@ -241,7 +278,8 @@
           `1. Servicio deseado: *${q1Val}*\n` +
           `2. Mayor problema actual: *${q2Val}*\n` +
           `3. Preocupación de salud: *${q3Val}*\n` +
-          `4. Lugar de entrega: *${q4Val}*\n\n` +
+          `4. Lugar de entrega: *${q4Val}*\n` +
+          `5. Inversión diaria en salud: *${q5Val}*\n\n` +
           `👤 *Mis Datos de Registro:*\n` +
           `- Nombre completo: *${nameVal}*\n` +
           `- WhatsApp de contacto: *${whatsappVal}*`;
