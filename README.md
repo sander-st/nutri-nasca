@@ -1,46 +1,46 @@
-# Astro Starter Kit: Basics
+# Nutri-Nasca: Landing Page de Validación de Mercado
 
-```sh
-pnpm create astro@latest -- --template basics
-```
+Nutri-Nasca es una landing page interactiva y optimizada para dispositivos móviles diseñada para validar la demanda de un servicio de suscripción de desayunos y almuerzos saludables en la ciudad de **Nasca, Perú**. 
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+El proyecto utiliza un enfoque de **psicología de ventas (AIDA)** y una **prueba de humo (smoke test)** para medir el interés real de profesionales y oficinistas antes de realizar inversiones logísticas y operativas.
 
-## 🚀 Project Structure
+---
 
-Inside of your Astro project, you'll see the following folders and files:
+## 🚀 Tecnologías Utilizadas
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+- **[Astro](https://astro.build/)**: Framework web moderno enfocado en la velocidad y optimización de entrega de HTML estático.
+- **Vanilla CSS**: Estilos a medida que evitan el exceso de código, garantizando un rendimiento óptimo en redes móviles locales.
+- **Google Fonts (Outfit)**: Tipografía premium y moderna para mejorar la legibilidad y estética del sitio.
+- **Integración con WhatsApp**: Redirección inteligente que detecta si el usuario está en un dispositivo móvil (usando la API clásica de WhatsApp) o en una PC (forzando WhatsApp Web) para evitar fricciones.
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+---
 
-## 🧞 Commands
+## 🛠️ Estructura del Proyecto
 
-All commands are run from the root of the project, from a terminal:
+La landing page se compone de secciones modulares ubicadas en la carpeta [src/components](file:///data/data/com.termux/files/home/desktop/nutri-nasca/src/components):
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+- **[Hero.astro](file:///data/data/com.termux/files/home/desktop/nutri-nasca/src/components/Hero.astro)**: Cabecera con propuesta de valor y disparadores psicológicos enfocados en el almuerzo del día a día.
+- **[PainPoints.astro](file:///data/data/com.termux/files/home/desktop/nutri-nasca/src/components/PainPoints.astro)**: Sección de agitación del dolor físico y financiero de una mala alimentación, generando conciencia sobre la salud a futuro.
+- **[Solution.astro](file:///data/data/com.termux/files/home/desktop/nutri-nasca/src/components/Solution.astro)**: Explicación de la suscripción saludable y el incentivo de un **30% de descuento** por lanzamiento.
+- **[SurveyForm.astro](file:///data/data/com.termux/files/home/desktop/nutri-nasca/src/components/SurveyForm.astro)**: Formulario interactivo que recopila preferencias (ubicación, tipo de servicio, presupuesto) y datos de contacto, redirigiendo al usuario al chat de WhatsApp del negocio con el mensaje listo.
 
-## 👀 Want to learn more?
+---
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## 🧞 Comandos y Desarrollo
+
+Para ejecutar el proyecto localmente y realizar pruebas, utiliza los siguientes comandos (con `pnpm`):
+
+| Comando | Acción |
+| :--- | :--- |
+| `pnpm install` | Instala las dependencias del proyecto |
+| `pnpm dev` | Inicia el servidor de desarrollo local en `localhost:4321` |
+| `pnpm build` | Compila la aplicación optimizada para producción en `./dist/` |
+| `pnpm preview` | Previsualiza el build de producción localmente |
+
+---
+
+## 📈 Estrategia de Validación de Clientes
+
+1. **Tráfico dirigido**: Campañas geolocalizadas en Nasca mediante Facebook/Instagram Ads orientadas a personas en oficinas de 23 a 55 años.
+2. **Medición de interés (Conversión)**: Conversión definida por los usuarios que envían la encuesta y llegan a WhatsApp para redimir el cupón.
+3. **Validación del modelo**: Si la tasa de respuesta supera el 15-20% de las visitas únicas, se procede con la fase de operaciones reales del negocio.
